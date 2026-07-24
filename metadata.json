@@ -1,0 +1,6 @@
+{
+  "name": "KDKMP Suka Mulya",
+  "description": "Microsite Resmi Koperasi Desa/Kelurahan Merah Putih (KDKMP) Suka Mulya, Kecamatan Bangkinang, Kabupaten Kampar, Provinsi Riau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
